@@ -1,0 +1,12 @@
+# G12 Unfinished Project
+#Accessing Remote content via REST APIs with Retrofit
+
+Complétez les TODO:
+- ApiService: endpoint `GET /posts`
+- RetrofitInstance: BASE_URL + ApiService
+- PostRepository: `fetchPosts()`
+- PostViewModel: `load()` avec coroutines et états
+- PostAdapter: `submit/onCreateViewHolder/onBindViewHolder`
+- MainActivity: ViewModel + observer états + `vm.load()`
+
+API: https://jsonplaceholder.typicode.com/
